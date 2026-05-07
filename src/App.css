@@ -1,0 +1,89 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* Centraliza horizontalmente */
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+.galeria {
+  display: grid;
+  /* Cria colunas automáticas. 
+     minmax(300px, 1fr) diz: "Tente ter pelo menos 300px, se sobrar espaço, divida por igual" */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px; /* Espaçamento entre os cards */
+  margin-top: 40px;
+}
+/* Container que centraliza o conteúdo no meio da tela */
+.container {
+  max-width: 1200px;
+  margin: 0 auto; /* Centraliza horizontalmente */
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+/* A MÁGICA: Define que os itens serão exibidos em grade (grid) */
+.galeria {
+  display: grid;
+  /* Cria colunas automáticas. 
+     minmax(300px, 1fr) diz: "Tente ter pelo menos 300px, se sobrar espaço, divida por igual" */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px; /* Espaçamento entre os cards */
+  margin-top: 40px;
+}
+
+/* Estilo visual do Card */
+.card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden; /* Garante que a imagem não saia da borda arredondada */
+  transition: transform 0.3s ease; /* Efeito suave ao passar o mouse */
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Efeito de "levante" quando o usuário passa o mouse */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Faz a imagem ocupar todo o topo do card sem distorcer */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 15px;
+}
+
+.classe {
+  display: block;
+  font-weight: bold;
+  color: black;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%; /* Botão ocupa toda a largura do card */
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+.botao {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+}
